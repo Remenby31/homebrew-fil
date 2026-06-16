@@ -2,7 +2,7 @@ class Fil < Formula
   desc "The thread to your terminals — access Mac terminal sessions from your iPhone"
   homepage "https://fil.sh"
   url "https://github.com/Remenby31/fil/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 ""  # Will be updated when we create the release
+  sha256 "010ac4c41e5e98351115bc36a1c7d0c6a54162eef803d8ba788c8cf3ece98ae8"
   license "MIT"
   head "https://github.com/Remenby31/fil.git", branch: "main"
 
